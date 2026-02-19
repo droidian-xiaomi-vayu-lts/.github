@@ -8,6 +8,6 @@ Before porting the kernel to Droidian. it was upstreamed to OpenELA 4.14.355, an
 The Droidian ported kernel repositories are the [kernel source](https://github.com/droidian-xiaomi-vayu-lts/linux-android-xiaomi-vayu-l4v3nx) and the [device's kernel packaging templates](https://github.com/droidian-xiaomi-vayu-lts/droidian-vayu-kernel-packaging-templates)
 
 # Releases
-Check for the latest Stable release (currently 101) on [this link](https://github.com/droidian-xiaomi-vayu-lts/droidian-images/releases)
+Check for the available releases on [this link](https://github.com/droidian-xiaomi-vayu-lts/droidian-images/releases)
 
 Follow the instructions in the release description.
